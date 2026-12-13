@@ -804,6 +804,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Prerequisites">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#data-host" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data host
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#accounts-and-tokens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accounts and tokens
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1086,6 +1114,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Prerequisites">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#data-host" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data host
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#accounts-and-tokens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accounts and tokens
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1140,7 +1196,7 @@
 
 <h1 id="data-management-setup">Data management setup<a class="headerlink" href="#data-management-setup" title="Permanent link">&para;</a></h1>
 <p>Each site manages its data with <a href="https://neurofedr8.github.io/faire/">faire</a>, driven by a
-machine-actionable data management plan (ma-DMP) built from the
+machine-actionable Data Management Plan (ma-DMP) built from the
 <a href="https://neurofedr8.github.io/faire-bids/">faire-bids</a> template collection.
 Orchestration is central, on the DBP GitLab (<a href="https://dbp.fedr8.org">https://dbp.fedr8.org</a>);
 data stays on-site, where the site's GitLab runners process it.</p>
@@ -1150,25 +1206,37 @@ data stays on-site, where the site's GitLab runners process it.</p>
     deriv --&gt; study[[study dataset / release]]
     gitlab -. pipelines .-&gt; runners[site runners]
     runners -. read/write .-&gt; streams &amp; rawbids &amp; deriv</code></pre>
-<div class="admonition note">
-<p class="admonition-title">TODO</p>
-<p>Per-site group layout on <a href="https://dbp.fedr8.org">dbp.fedr8.org</a> and who holds the site's tokens.</p>
-</div>
 <h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
-<p>On the data steward's machine: <a href="https://git-scm.com/">git</a>,
-<a href="https://git-annex.branchable.com/install/">git-annex</a> and faire:</p>
-<div class="language-sh highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>git+https://github.com/neurofedr8/faire
-</span></code></pre></div>
+<h3 id="data-host">Data host<a class="headerlink" href="#data-host" title="Permanent link">&para;</a></h3>
+<p>Data management runs on a <strong>data host</strong> at the site, which holds the data stores and runs the
+runners. It needs:</p>
+<ul>
+<li>Linux with <a href="https://git-scm.com/">git</a>, <a href="https://git-annex.branchable.com/install/">git-annex</a>,
+  <a href="https://docs.docker.com/engine/install/">Docker</a> with Compose, and Apptainer (used by the
+  runners, in privileged containers);</li>
+<li>faire, installed with <code>uv tool install git+https://github.com/neurofedr8/faire</code>;</li>
+<li>storage space for the two stores described in <a href="#1-bootstrap-the-sites-dmp">step 1</a>; that storage need to be persistent, redundant and ideally backed-up.</li>
+<li>network access to <a href="https://dbp.fedr8.org">dbp.fedr8.org</a> and, for the release,
+  huggingface.co, and to the instruments (or their receivers, see <a href="data-indexing.html">indexing</a>).</li>
+</ul>
+<p>With local stores (<code>ria+file://</code>), <code>faire init</code>, <code>faire index</code> and the runners must all be deployed on
+this host. With <code>ria+ssh://</code> stores runners can be deployed on different machines that have
+non-interactive (key-based) SSH access to the stores.</p>
+<h3 id="accounts-and-tokens">Accounts and tokens<a class="headerlink" href="#accounts-and-tokens" title="Permanent link">&para;</a></h3>
 <p>On <a href="https://dbp.fedr8.org">dbp.fedr8.org</a>:</p>
 <ul>
-<li>the site's root group, e.g. <code>dbp/&lt;site&gt;</code> (created by an admin);</li>
+<li>the site's root group, <code>digital-brain-project/&lt;site&gt;</code> (created by an admin);</li>
 <li>a group access token with the <code>api</code> scope and the Owner role (<code>create_runner</code> scope as well to
   register the runners), exported as <code>FAIRE_GITLAB_TOKEN</code>.</li>
 </ul>
+<p>On <a href="https://huggingface.co">Hugging Face</a>, a token with write access to the
+<code>digital-brain-project</code> organization, <strong>with the right to create repositories</strong>, exported as
+<code>HF_TOKEN</code> when running <code>faire init</code>: init creates the (private) release repositories. The CI
+needs another token for pushing only (see <a href="#2-initialize-the-sites-datasets">step 2</a>).</p>
 <h2 id="1-bootstrap-the-sites-dmp">1. Bootstrap the site's DMP<a class="headerlink" href="#1-bootstrap-the-sites-dmp" title="Permanent link">&para;</a></h2>
 <p><code>faire bootstrap</code> asks a few questions (streams, instruments, MRI data, session sets,
 derivatives, storage, release) and writes a validated first ma-DMP:</p>
-<div class="language-sh highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>faire<span class="w"> </span>bootstrap<span class="w"> </span>https://github.com/neurofedr8/faire-bids.git<span class="w"> </span>dmp.json<span class="w"> </span>--vcs-ref<span class="w"> </span>main
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>faire<span class="w"> </span>bootstrap<span class="w"> </span>https://github.com/neurofedr8/faire-bids.git<span class="w"> </span>dmp.json
 </span></code></pre></div>
 <table>
 <thead>
@@ -1196,37 +1264,42 @@ derivatives, storage, release) and writes a validated first ma-DMP:</p>
 </tr>
 <tr>
 <td>local storage</td>
-<td>site RIA store, e.g. <code>ria+file:///data/faire-ria-store</code></td>
+<td>the <em>open</em> store: all content except the sensitive one, read by all runners, e.g. <code>ria+file:///data/dbp-store</code> or <code>ria+ssh://hostname.local/data/dbp-store</code></td>
 </tr>
 <tr>
 <td>sensitive storage</td>
-<td>a second RIA store, for streams and undefaced images</td>
+<td>a second, separate RIA store for the streams (raw recordings) and undefaced images, only reached by the sensitive and faire runners, e.g. <code>ria+file:///data/dbp-store-sensitive</code> or <code>ria+ssh://hostname.local/data/dbp-store-sensitive</code></td>
 </tr>
 <tr>
 <td>public release URL</td>
-<td>empty for now</td>
+<td><code>https://huggingface.co/datasets/digital-brain-project/&lt;site&gt;.{dataset_id}</code>, with <code>&lt;site&gt;</code> the short site acronym; type <code>{dataset_id}</code> literally, faire replaces it by each dataset's name (<code>bids</code>, <code>fmriprep</code>, ...)</td>
 </tr>
 </tbody>
 </table>
+<p>A <em>RIA store</em> is a plain directory (<code>ria+file://</code>) or a directory reachable over SSH
+(<code>ria+ssh://</code>) in which DataLad keeps the annexed content. Keeping undefaced images in a second
+store lets the runners that process derivatives work on defaced data only.</p>
 <p>Answers are kept in <code>dmp.answers.yml</code>; rerun the same command to resume. Then edit <code>dmp.json</code>
 (replace any <code>TODO</code> / <code>example.org</code> value) and check it:</p>
-<div class="language-sh highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>faire<span class="w"> </span>validate<span class="w"> </span>dmp.json
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>faire<span class="w"> </span>validate<span class="w"> </span>dmp.json
 </span></code></pre></div>
-<p><code>madmp-dbp-bc.json</code> in faire-bids is the DBP plan of Boston College, a reference for other sites.</p>
-<div class="admonition note">
-<p class="admonition-title">TODO</p>
-<p>Where the site DMPs are versioned, and the DBP-wide answers (site codes, session sets, derivatives).</p>
-</div>
 <h2 id="2-initialize-the-sites-datasets">2. Initialize the site's datasets<a class="headerlink" href="#2-initialize-the-sites-datasets" title="Permanent link">&para;</a></h2>
 <p><code>faire init</code> creates one GitLab project per dataset of the plan (streams, raw BIDS,
 derivatives, study dataset) under the site group, with protected branches and CI:</p>
-<div class="language-sh highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">FAIRE_GITLAB_TOKEN</span><span class="o">=</span>&lt;token&gt;
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>faire<span class="w"> </span>init<span class="w"> </span>dmp.json<span class="w"> </span>--platform<span class="w"> </span>gitlab<span class="w"> </span>--platform-url<span class="w"> </span>https://dbp.fedr8.org<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span>--group<span class="w"> </span>dbp/&lt;site&gt;<span class="w"> </span>--workdir<span class="w"> </span>./&lt;site&gt;-faire<span class="w"> </span>--dry-run
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">FAIRE_GITLAB_TOKEN</span><span class="o">=</span>&lt;token&gt;
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nb">export</span><span class="w"> </span><span class="nv">HF_TOKEN</span><span class="o">=</span>&lt;token<span class="w"> </span>allowed<span class="w"> </span>to<span class="w"> </span>create<span class="w"> </span>repositories&gt;
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>faire<span class="w"> </span>init<span class="w"> </span>dmp.json<span class="w"> </span>--platform<span class="w"> </span>gitlab<span class="w"> </span>--platform-url<span class="w"> </span>https://dbp.fedr8.org<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span>--group<span class="w"> </span>digital-brain-project/&lt;site&gt;<span class="w"> </span>--workdir<span class="w"> </span>./&lt;site&gt;-faire<span class="w"> </span>--dry-run
 </span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>With local stores (<code>ria+file://</code>), run this step on the <a href="#data-host">data host</a>: the same
+machine must receive and index the data, and run the runners that process it.</p>
+</div>
 <p>Remove <code>--dry-run</code> once the report looks right. After editing <code>dmp.json</code>, run <code>faire init</code>
 again to reconcile the projects with the plan.</p>
-<p>Set the CI/CD variables on the site group (<em>Settings &gt; CI/CD &gt; Variables</em>):</p>
+<p>Set the CI/CD variables (<em>Settings &gt; CI/CD &gt; Variables</em>). The first three are set once on the
+<code>digital-brain-project</code> group, so every site inherits them:</p>
 <table>
 <thead>
 <tr>
@@ -1236,10 +1309,6 @@ again to reconcile the projects with the plan.</p>
 </thead>
 <tbody>
 <tr>
-<td><code>FAIRE_GITLAB_TOKEN</code></td>
-<td>the access token, masked</td>
-</tr>
-<tr>
 <td><code>FAIRE_IMAGE</code></td>
 <td><code>ghcr.io/neurofedr8/faire-bids:latest</code></td>
 </tr>
@@ -1247,16 +1316,24 @@ again to reconcile the projects with the plan.</p>
 <td><code>FS_LICENSE</code></td>
 <td>type <strong>File</strong>, the <a href="https://surfer.nmr.mgh.harvard.edu/registration.html">FreeSurfer license</a></td>
 </tr>
+<tr>
+<td><code>HF_TOKEN</code></td>
+<td>masked; a narrower token than the one used for init: write access to the release repositories (git and git-lfs push), without the right to create repositories</td>
+</tr>
+<tr>
+<td><code>FAIRE_GITLAB_TOKEN</code></td>
+<td>masked; on the <strong>site group</strong> only: the site's access token</td>
+</tr>
 </tbody>
 </table>
 <h2 id="3-deploy-the-site-runners">3. Deploy the site runners<a class="headerlink" href="#3-deploy-the-site-runners" title="Permanent link">&para;</a></h2>
 <p>The runners do all the work on data, so they run on-site, next to the storage.
 <code>faire runners</code> renders a Docker Compose deployment for one host and registers its runners in
 the site group:</p>
-<div class="language-sh highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">FAIRE_GITLAB_TOKEN</span><span class="o">=</span>&lt;group<span class="w"> </span>access<span class="w"> </span>token&gt;
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>faire<span class="w"> </span>runners<span class="w"> </span>https://github.com/neurofedr8/faire-bids.git<span class="w"> </span>/srv/faire-runners<span class="w"> </span>--vcs-ref<span class="w"> </span>main<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span>--platform<span class="w"> </span>gitlab<span class="w"> </span>--platform-url<span class="w"> </span>https://dbp.fedr8.org<span class="w"> </span>--group<span class="w"> </span>dbp/&lt;site&gt;
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nb">cd</span><span class="w"> </span>/srv/faire-runners<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">FAIRE_GITLAB_TOKEN</span><span class="o">=</span>&lt;group<span class="w"> </span>access<span class="w"> </span>token&gt;
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>faire<span class="w"> </span>runners<span class="w"> </span>https://github.com/neurofedr8/faire-bids.git<span class="w"> </span>/srv/faire-runners<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span>--platform<span class="w"> </span>gitlab<span class="w"> </span>--platform-url<span class="w"> </span>https://dbp.fedr8.org<span class="w"> </span>--group<span class="w"> </span>digital-brain-project/&lt;site&gt;
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="nb">cd</span><span class="w"> </span>/srv/faire-runners<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
 </span></code></pre></div>
 <p>It asks which roles the host serves, and the paths of the stores:</p>
 <table>
@@ -1295,7 +1372,7 @@ the site group:</p>
 </tr>
 </tbody>
 </table>
-<p>A single host may serve every role. Processing runners need Apptainer (privileged containers).</p>
+<p>A single host may serve every role.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p><code>/srv/faire-runners</code> holds the runner tokens: keep it out of git, readable by its owner only.
