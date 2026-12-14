@@ -70,6 +70,24 @@ A *RIA store* is a plain directory (`ria+file://`) or a directory reachable over
 (`ria+ssh://`) in which DataLad keeps the annexed content. Keeping undefaced images in a second
 store lets the runners that process derivatives work on defaced data only.
 
+#### Finding the instrument ID of an MRI scanner
+
+The instrument ID must be exactly what `faire index` derives from the DICOM headers
+(`ManufacturerModelName` + `DeviceSerialNumber`, keeping only letters, digits and `-`), otherwise
+the items are refused. Read it from any DICOM file of the scanner:
+
+```sh
+uv run --with pydicom python - /path/to/any/file.dcm <<'PY'
+import re, sys, pydicom
+
+ds = pydicom.dcmread(sys.argv[1], stop_before_pixels=True)
+clean = lambda v: re.sub(r"[^A-Za-z0-9-]", "", str(v))
+print(clean(ds.ManufacturerModelName) + clean(ds.DeviceSerialNumber))
+PY
+```
+
+For a Prisma with serial number 166193 this prints `Prisma166193`: answer `Prisma166193@<site>`.
+
 Answers are kept in `dmp.answers.yml`; rerun the same command to resume. Then edit `dmp.json`
 (replace any `TODO` / `example.org` value) and check it:
 

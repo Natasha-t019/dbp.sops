@@ -30,17 +30,15 @@ From any machine of the site that reaches the received files and the sensitive s
 ```sh
 export FAIRE_GITLAB_TOKEN=<token allowed to push to the stream>
 faire index https://dbp.fedr8.org/digital-brain-project/<site>/sourcedata/<stream>/<instance>.git \
-    /path/to/received --dry-run
+    /path/to/a/new/session_data/ --item --dry-run
 ```
 
-Each top-level entry of `/path/to/received` is one item; `--item` indexes the directory itself
-as the only item. The instance is cloned once into `--clone` (default `./<instance>`) and
-reused. Remove `--dry-run` to index.
+Remove `--dry-run` to index.
 
 ## Indexing from a data receiver
 
 Indexing can be triggered by the receiver itself once a session is complete. With DCMTK's
-`storescp` as the DICOM receiver of the MRI console:
+`storescp` as the DICOM receiver from the MRI console or relayed from a PACS:
 
 ```sh
 storescp --output-directory /data/incoming \
@@ -54,6 +52,8 @@ storescp --output-directory /data/incoming \
 `#p` is the folder of the study just received; `--eostudy-timeout` is how long without new
 images ends a study. The same pattern applies to other receivers (a sync of the task computer,
 the MEG acquisition machine) when they can run a command after a transfer.
+
+A docker image containing `faire` and `dcmtk`'s `storescp` is available at `docker://ghcr.io/neurofedr8/faire-bids:latest
 
 !!! note "TODO"
     Per-site receivers (DICOM node, MEG, eye tracker, task PC), their service units, the token
