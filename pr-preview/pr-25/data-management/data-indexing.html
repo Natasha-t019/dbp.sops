@@ -1157,14 +1157,12 @@ the acquisition starts.</p>
 <p>From any machine of the site that reaches the received files and the sensitive store:</p>
 <div class="language-sh highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">FAIRE_GITLAB_TOKEN</span><span class="o">=</span>&lt;token<span class="w"> </span>allowed<span class="w"> </span>to<span class="w"> </span>push<span class="w"> </span>to<span class="w"> </span>the<span class="w"> </span>stream&gt;
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>faire<span class="w"> </span>index<span class="w"> </span>https://dbp.fedr8.org/digital-brain-project/&lt;site&gt;/sourcedata/&lt;stream&gt;/&lt;instance&gt;.git<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span>/path/to/received<span class="w"> </span>--dry-run
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span>/path/to/a/new/session_data/<span class="w"> </span>--item<span class="w"> </span>--dry-run
 </span></code></pre></div>
-<p>Each top-level entry of <code>/path/to/received</code> is one item; <code>--item</code> indexes the directory itself
-as the only item. The instance is cloned once into <code>--clone</code> (default <code>./&lt;instance&gt;</code>) and
-reused. Remove <code>--dry-run</code> to index.</p>
+<p>Remove <code>--dry-run</code> to index.</p>
 <h2 id="indexing-from-a-data-receiver">Indexing from a data receiver<a class="headerlink" href="#indexing-from-a-data-receiver" title="Permanent link">&para;</a></h2>
 <p>Indexing can be triggered by the receiver itself once a session is complete. With DCMTK's
-<code>storescp</code> as the DICOM receiver of the MRI console:</p>
+<code>storescp</code> as the DICOM receiver from the MRI console or relayed from a PACS:</p>
 <div class="language-sh highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>storescp<span class="w"> </span>--output-directory<span class="w"> </span>/data/incoming<span class="w"> </span><span class="se">\</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span>--sort-on-study-uid<span class="w"> </span>study<span class="w"> </span><span class="se">\</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span>--eostudy-timeout<span class="w"> </span><span class="m">60</span><span class="w"> </span><span class="se">\</span>
@@ -1175,6 +1173,7 @@ reused. Remove <code>--dry-run</code> to index.</p>
 <p><code>#p</code> is the folder of the study just received; <code>--eostudy-timeout</code> is how long without new
 images ends a study. The same pattern applies to other receivers (a sync of the task computer,
 the MEG acquisition machine) when they can run a command after a transfer.</p>
+<p>A docker image containing <code>faire</code> and <code>dcmtk</code>'s <code>storescp</code> is available at `docker://ghcr.io/neurofedr8/faire-bids:latest</p>
 <div class="admonition note">
 <p class="admonition-title">TODO</p>
 <p>Per-site receivers (DICOM node, MEG, eye tracker, task PC), their service units, the token
