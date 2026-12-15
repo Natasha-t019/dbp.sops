@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # MRI sequence { #acquisition-mri }
 
 ## Functional sequences - general principles

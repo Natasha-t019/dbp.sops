@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Data curation { #data-curation }
 
 Curation happens on the DBP GitLab, [https://dbp.fedr8.org](https://dbp.fedr8.org/digital-brain-project/<site>): each

@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Common cognitive tasks { #cognitive-tasks }
 
 ## Overview

@@ -11,18 +11,22 @@ nav:
     - Home: index.md
     - Change History: changes.md     # [BASILE]
     - Recruitment and Screening: recruitment.md # [JULIE]
-    - Measurement and setup:
-      - MRI sequence: acquisition-mri.md # [JOERN]
+    - Measurement and setup: 
+      - Setup: setup.md
+      - MRI acquisition:
+        - MRI Sequence: acquisition-mri.md # [JOERN]
+        - MRI SOP: mri-sop.md
       - MEG acquisition: acquisition-meg.md # [CHRISTOPH]
       - iEEG acquisition: acquisition-ieeg.md # [?]
       - Eye tracking:  acquisition-eye.md # [?]
-      - Screens, response devices, etc: acquisition-other.md
-    - Paradigms:
-      - Multi-task battery: mtb-instructions.md  # Joern and Bassel
-      - Common cognitive tasks: cognitive-tasks.md # Anya
+      - Screen and Response Devices: acquisition-other.md
+    - Paradigms: 
+      - Multi-task battery: mtb-instructions.md  # Joern and Bassel 
+      - Common cognitive tasks: cognitive-tasks.md # Anya 
       - Common video games: games.md
       - Retinotopic localizer: retinotopy.md
-    - Session design: session-design.md
+      - MEG tasks: meg-tasks.md
+    - Session design: session-design.md  
     - Data management: # BASILE
       - Setup: data-management/data-management-setup.md
       - Data indexing: data-management/data-indexing.md
@@ -34,6 +38,7 @@ nav:
       - Event data formats: data-management/data-format.md
 theme:
   name: material
+  custom_dir: overrides
   features:
     - tabs
     - content.code.copy
@@ -55,6 +60,7 @@ plugins:
 markdown_extensions:
   - admonition
   - attr_list
+  - md_in_html
   - footnotes
   - toc:
       permalink: true
@@ -88,3 +94,6 @@ extra_javascript:
   - js/mathjax.js
   - https://polyfill.io/v3/polyfill.min.js?features=es6
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+exclude_docs: |
+  examples/

@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Data management setup { #data-management-setup }
 
 Each site manages its data with [faire](https://neurofedr8.github.io/faire/), driven by a

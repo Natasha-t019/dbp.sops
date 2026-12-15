@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Common video games { #games }
 
 ## Overview

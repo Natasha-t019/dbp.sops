@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Neural data validation (neuralreport) { #neuralreport }
 
 !!! note "Neuralreport documentation"
@@ -359,4 +364,4 @@ For the tool itself (options, errors, cluster setup), see the
 [neuralreport documentation](https://facebookresearch.github.io/neuroai/dev/neuralreport/)
 and [source repository](https://github.com/facebookresearch/neuroai/tree/main/neuralreport-repo).
 For how a DBP task maps onto events (and which game events are available), see
-the [multi-task battery](mtb-instructions.md) and [games](games.md) pages.
+the [multi-task battery](../mtb-instructions.md) and [games](../games.md) pages.

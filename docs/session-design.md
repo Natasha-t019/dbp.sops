@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Session design { #session-design }
 
 Each time a participant steps into the scanner (regardless of modality), we talk of a **session**.
@@ -135,6 +140,19 @@ Whether to choose from one or the other is a matter of taste. In both cases, you
 Pay attention to button bindings (curriculum for games, controls/ for other tasks)! You should change it in accordance to whatever you are using on your site, although the preference is to use Current Design's gamepad!
 
 Once you're happy with your changes, you can save them and use the resulting script externally with session-menu or a terminal OR click "Start recording" from the session_scheduler itself. Clicking blocks will then play the clicked blocks directly, allowing you to run the task.
+
+
+### Session plan { #session-plan }
+
+Before each session:
+
+- [ ] Open the session in the session scheduler, with the participant's label and the
+      session number. Labels follow the [naming conventions](data-management/naming.md).
+- [ ] Check the session script's `RIG=` line names your site's rig file, and that the button
+      bindings match the response device you will use (controls files for the tasks,
+      curriculum files for the games).
+- [ ] Note which runs are planned and in which order, to get an estimate of how long the
+      session will take (factor in time for a break too).
 
 
 ## 4. How to design your own sessions

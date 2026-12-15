@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Data indexing { #data-indexing }
 
 Indexing adds the files received from an instrument to a **stream instance**: one repository

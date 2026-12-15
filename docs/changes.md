@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Change History { #changes }
 
 All notable changes to these SOPs are documented below, starting with the most recent version of the document. 

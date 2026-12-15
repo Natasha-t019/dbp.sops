@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Preparing and applying the medical tape</title>
+  <desc id="d">Panel 1: a strip of medical tape whose two ends are sticky and whose middle is not. Panel 2: the strip runs across the participant's forehead; the sticky ends attach to the two sides of the head coil and the non-sticky middle rests on the forehead without sticking.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#fff"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#1f2328" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="500" fill="#fff"/>
+
+  <!-- ===== Panel 1: the prepared strip ===== -->
+  <text x="30" y="42" font-size="20" font-weight="600" fill="#1f2328">1. Prepare the tape</text>
+  <text x="30" y="66" font-size="14" fill="#57606a">Seen from the side that faces the participant</text>
+
+  <!-- label above: non-sticky middle -->
+  <text x="240" y="128" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Non-sticky middle</text>
+  <text x="240" y="147" font-size="13" text-anchor="middle" fill="#57606a">rests on the forehead, must not stick to the skin</text>
+  <line x1="240" y1="156" x2="240" y2="174" stroke="#1f2328" stroke-width="1.5"/>
+
+  <!-- strip -->
+  <rect x="30" y="180" width="420" height="46" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <rect x="30" y="180" width="80" height="46" fill="url(#hatch)" stroke="#1f2328" stroke-width="2"/>
+  <rect x="370" y="180" width="80" height="46" fill="url(#hatch)" stroke="#1f2328" stroke-width="2"/>
+
+  <!-- bracket below: sticky ends -->
+  <path d="M70,234 L70,262 L410,262 L410,234" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+  <line x1="240" y1="262" x2="240" y2="276" stroke="#1f2328" stroke-width="1.5"/>
+  <text x="240" y="298" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Sticky ends</text>
+  <text x="240" y="317" font-size="13" text-anchor="middle" fill="#57606a">attach to the two sides of the head coil</text>
+
+  <!-- legend -->
+  <rect x="30" y="392" width="46" height="24" fill="url(#hatch)" stroke="#1f2328" stroke-width="2"/>
+  <text x="88" y="409" font-size="14" fill="#1f2328">Sticky (adhesive) side</text>
+  <rect x="30" y="432" width="46" height="24" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="88" y="449" font-size="14" fill="#1f2328">Non-sticky side</text>
+
+  <line x1="490" y1="30" x2="490" y2="470" stroke="#d0d7de" stroke-width="1.5"/>
+
+  <!-- ===== Panel 2: applied ===== -->
+  <text x="520" y="42" font-size="20" font-weight="600" fill="#1f2328">2. Apply it across the forehead</text>
+  <text x="520" y="66" font-size="14" fill="#57606a">Seen from above the participant's face</text>
+
+  <!-- head coil: two side rails joined at the back -->
+  <path d="M580,110 L580,430 Q580,446 596,446 L864,446 Q880,446 880,430 L880,110" fill="none" stroke="#1f2328" stroke-width="2"/>
+  <rect x="568" y="110" width="24" height="320" rx="6" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <rect x="868" y="110" width="24" height="320" rx="6" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+
+  <!-- head -->
+  <ellipse cx="730" cy="290" rx="98" ry="128" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <path d="M690,282 q12,-8 24,0 M746,282 q12,-8 24,0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+  <path d="M730,298 L724,330 L736,330" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+  <path d="M708,360 q22,12 44,0" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+
+  <!-- tape over the forehead -->
+  <path d="M580,222 Q730,196 880,222 L880,246 Q730,220 580,246 Z" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <rect x="568" y="218" width="24" height="32" fill="url(#hatch)" stroke="#1f2328" stroke-width="2"/>
+  <rect x="868" y="218" width="24" height="32" fill="url(#hatch)" stroke="#1f2328" stroke-width="2"/>
+
+  <!-- callouts -->
+  <text x="730" y="128" font-size="13" text-anchor="middle" fill="#1f2328">middle rests on the forehead</text>
+  <line x1="730" y1="136" x2="730" y2="204" stroke="#1f2328" stroke-width="1.5"/>
+  <circle cx="730" cy="207" r="3" fill="#1f2328"/>
+
+  <text x="730" y="478" font-size="13" text-anchor="middle" fill="#1f2328">sticky ends stick to the head coil on each side</text>
+  <path d="M580,256 L580,262" stroke="#1f2328" stroke-width="0"/>
+  <line x1="580" y1="250" x2="600" y2="462" stroke="#1f2328" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="880" y1="250" x2="860" y2="462" stroke="#1f2328" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="580" y="102" font-size="12" text-anchor="middle" fill="#57606a">head coil</text>
+  <text x="880" y="102" font-size="12" text-anchor="middle" fill="#57606a">head coil</text>
+</svg>

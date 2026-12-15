@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Preprocessing { #preprocessing }
 
 Preprocessing is run by faire in CI, on the site's `preproc-runner`, and nothing is run by hand.

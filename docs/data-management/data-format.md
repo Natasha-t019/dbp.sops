@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Event data formats for automatic reading { #data-format }
 
 !!! note "Why this page"
@@ -281,6 +286,6 @@ metadata where identifiers hide.
 
 - [Neural data validation (neuralreport)](neuralreport.md) — the validation this
   events format feeds into.
-- [Multi-task battery](mtb-instructions.md),
-  [common cognitive tasks](cognitive-tasks.md) and [games](games.md) — the task
+- [Multi-task battery](../mtb-instructions.md),
+  [common cognitive tasks](../cognitive-tasks.md) and [games](../games.md) — the task
   content these events describe.

@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Quality Assessment and Control { #qa-qc }
 
 Quality control is part of the [curation](data-curation.md) workflow: every session is checked by

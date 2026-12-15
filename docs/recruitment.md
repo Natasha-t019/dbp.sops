@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Recruitment and Screening { #recruitment }
 
 ## Overview
@@ -106,8 +111,29 @@ To avoid asking for names or emails inside the survey, each participant receives
 
 ### MRI check
 
-- **Claustrophobia:** *"Are you claustrophobic?"*
-- Complete the local facility's full MRI safety screening questionnaire prior to scanning.
+Ask the participant whether any of the following apply, and if **yes**, record the
+**location**, **type**, and **whether it can be removed**. Any **yes** is reviewed by your
+site's MR safety staff before the participant is scheduled.
+
+- **Claustrophobia:** *"Are you claustrophobic?"* Ask whether the participant experiences
+  claustrophobia and document their response during screening. If they report
+  claustrophobia severe enough to prevent MRI completion, mark them ineligible for the study.
+- Cardiac pacemaker or implantable cardioverter-defibrillator (ICD)
+- Aneurysm clip, heart valve, or vascular stent, coil or filter
+- Cochlear implant or implanted hearing aid
+- Neurostimulation system or spinal cord stimulator
+- Insulin pump or other implanted medication-delivery device
+- Any other electronic, magnetically activated or implanted device
+- Metal fragments or foreign bodies, especially in or near the eyes (for example from metalworking)
+- Previous surgery, including joint replacements, pins, plates or screws
+- Artificial limb or prosthesis of any kind
+- Dental braces, permanent retainers, or other non-removable dental work
+- Tattoos, permanent makeup, or piercings that cannot be removed
+- Transdermal medication patch
+- Intrauterine device (IUD)
+- Removable hearing aid
+- Current pregnancy, confirmed or suspected
+- Body size: can the participant lie comfortably in the scanner bore and head coil?
 
 ### MEG compatibility
 
@@ -133,7 +159,16 @@ Ask the participant to specify whether they have any of the following devices—
 
 ### Eye-tracking check
 
-- **Corrective lenses:** *"Do you wear glasses? If yes, are you able to wear contact lenses?"*
+The eyetracker uses infrared illumination to detect the pupil center and the corneal
+reflection (CR). Certain features can disrupt this detection:
+
+- **Corrective eyewear:** *"Do you wear glasses? If yes, are you able to wear contact
+  lenses?"* Standard glasses cause severe reflections and cannot be worn inside the head
+  coil. Participants must either use MR-compatible prescription lenses, contact lenses, or have visual acuity
+  sharp enough to read the display without correction.
+- **Mascara and eye makeup:** request that participants arrive without eye makeup. Mascara,
+  especially lengthening or volumizing types, can be interpreted by the camera as part of the
+  pupil or create false shadows.
 
 ## Recruitment and scheduling procedures
 

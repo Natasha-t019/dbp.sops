@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # Multi-task battery { #mtb-instructions }
 
 ## Overview
