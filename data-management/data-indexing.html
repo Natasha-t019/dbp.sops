@@ -12,28 +12,28 @@
         <meta name="author" content="The DBP team">
       
       
-        <link rel="canonical" href="https://www.nipreps.org/sops-cookiecutter/preprocessing.html">
+        <link rel="canonical" href="https://www.nipreps.org/sops-cookiecutter/data-management/data-indexing.html">
       
       
-        <link rel="prev" href="qa-qc.html">
+        <link rel="prev" href="data-management-setup.html">
       
       
-        <link rel="next" href="neuralreport.html">
+        <link rel="next" href="data-curation.html">
       
       
         
       
       
-      <link rel="icon" href="assets/images/favicon.png">
+      <link rel="icon" href="../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Preprocessing - Digital Brain Project - (SOP) </title>
+        <title>Data indexing - Digital Brain Project - (SOP) </title>
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
       
   
@@ -67,9 +67,9 @@
       
     
     
-      <link rel="stylesheet" href="stylesheets/extra.css">
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#preprocessing" class="md-skip">
+        <a href="#data-indexing" class="md-skip">
           Skip to content
         </a>
       
@@ -103,7 +103,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="Digital Brain Project - (SOP) " class="md-header__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
+    <a href="../index.html" title="Digital Brain Project - (SOP) " class="md-header__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -123,7 +123,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Preprocessing
+              Data indexing
             
           </span>
         </div>
@@ -201,7 +201,7 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="Digital Brain Project - (SOP) " class="md-nav__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
+    <a href="../index.html" title="Digital Brain Project - (SOP) " class="md-nav__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -219,7 +219,7 @@
   
   
     <li class="md-nav__item">
-      <a href="index.html" class="md-nav__link">
+      <a href="../index.html" class="md-nav__link">
         
   
   
@@ -246,7 +246,7 @@
   
   
     <li class="md-nav__item">
-      <a href="changes.html" class="md-nav__link">
+      <a href="../changes.html" class="md-nav__link">
         
   
   
@@ -273,7 +273,7 @@
   
   
     <li class="md-nav__item">
-      <a href="recruitment.html" class="md-nav__link">
+      <a href="../recruitment.html" class="md-nav__link">
         
   
   
@@ -347,7 +347,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-mri.html" class="md-nav__link">
+      <a href="../acquisition-mri.html" class="md-nav__link">
         
   
   
@@ -375,7 +375,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-meg.html" class="md-nav__link">
+      <a href="../acquisition-meg.html" class="md-nav__link">
         
   
   
@@ -403,7 +403,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-ieeg.html" class="md-nav__link">
+      <a href="../acquisition-ieeg.html" class="md-nav__link">
         
   
   
@@ -431,7 +431,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-eye.html" class="md-nav__link">
+      <a href="../acquisition-eye.html" class="md-nav__link">
         
   
   
@@ -459,7 +459,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-other.html" class="md-nav__link">
+      <a href="../acquisition-other.html" class="md-nav__link">
         
   
   
@@ -541,7 +541,7 @@
   
   
     <li class="md-nav__item">
-      <a href="mtb-instructions.html" class="md-nav__link">
+      <a href="../mtb-instructions.html" class="md-nav__link">
         
   
   
@@ -569,7 +569,7 @@
   
   
     <li class="md-nav__item">
-      <a href="cognitive-tasks.html" class="md-nav__link">
+      <a href="../cognitive-tasks.html" class="md-nav__link">
         
   
   
@@ -597,7 +597,7 @@
   
   
     <li class="md-nav__item">
-      <a href="games.html" class="md-nav__link">
+      <a href="../games.html" class="md-nav__link">
         
   
   
@@ -625,7 +625,7 @@
   
   
     <li class="md-nav__item">
-      <a href="retinotopy.html" class="md-nav__link">
+      <a href="../retinotopy.html" class="md-nav__link">
         
   
   
@@ -660,7 +660,7 @@
   
   
     <li class="md-nav__item">
-      <a href="session-design.html" class="md-nav__link">
+      <a href="../session-design.html" class="md-nav__link">
         
   
   
@@ -736,6 +736,170 @@
   
   
     <li class="md-nav__item">
+      <a href="data-management-setup.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data indexing
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="data-indexing.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data indexing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#identifying-sessions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identifying sessions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#manual-indexing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manual indexing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#indexing-from-a-data-receiver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Indexing from a data receiver
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="data-curation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data curation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="naming.html" class="md-nav__link">
         
   
@@ -789,19 +953,10 @@
                 
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-      <a href="preprocessing.html" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="preprocessing.html" class="md-nav__link">
         
   
   
@@ -817,7 +972,6 @@
   
 
       </a>
-      
     </li>
   
 
@@ -906,6 +1060,47 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#identifying-sessions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identifying sessions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#manual-indexing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manual indexing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#indexing-from-a-data-receiver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Indexing from a data receiver
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -921,7 +1116,69 @@
 
 
 
-<h1 id="preprocessing">Preprocessing<a class="headerlink" href="#preprocessing" title="Permanent link">&para;</a></h1>
+<h1 id="data-indexing">Data indexing<a class="headerlink" href="#data-indexing" title="Permanent link">&para;</a></h1>
+<p>Indexing adds the files received from an instrument to a <strong>stream instance</strong>: one repository
+per stream and instrument, created by <code>faire init</code>, e.g.
+<code>digital-brain-project/&lt;site&gt;/sourcedata/dicoms/&lt;site&gt;_&lt;instrument id&gt;</code>. <code>faire index</code> stores the content in the
+site's sensitive store, pushes the history to GitLab, and the push opens (or updates) the
+session for curation (see <a href="data-curation.html">Data curation</a>).</p>
+<h2 id="identifying-sessions">Identifying sessions<a class="headerlink" href="#identifying-sessions" title="Permanent link">&para;</a></h2>
+<p>Each received item (a top-level folder or file) is attributed to a subject and session by the
+stream's heuristic, which matches <code>sub-&lt;subject&gt;_ses-&lt;session&gt;[_pilot]</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Stream</th>
+<th>Matched against</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MRI DICOMs</td>
+<td>DICOM <code>PatientName</code>, entered at the console</td>
+<td><code>sub-W01_ses-01</code></td>
+</tr>
+<tr>
+<td>other streams</td>
+<td>the item name</td>
+<td><code>sub-W01_ses-01/</code>, <code>sub-W01_ses-01_pilot.edf</code></td>
+</tr>
+</tbody>
+</table>
+<p>The instrument is read from the DICOM headers (MRI) or is the stream's only one; items from
+another instrument are refused. See <a href="naming.html">Naming conventions</a>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>A wrong <code>PatientName</code> or file name lands the data in the wrong session. Check it before
+the acquisition starts.</p>
+</div>
+<h2 id="manual-indexing">Manual indexing<a class="headerlink" href="#manual-indexing" title="Permanent link">&para;</a></h2>
+<p>From any machine of the site that reaches the received files and the sensitive store:</p>
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">FAIRE_GITLAB_TOKEN</span><span class="o">=</span>&lt;token<span class="w"> </span>allowed<span class="w"> </span>to<span class="w"> </span>push<span class="w"> </span>to<span class="w"> </span>the<span class="w"> </span>stream&gt;
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>faire<span class="w"> </span>index<span class="w"> </span>https://dbp.fedr8.org/digital-brain-project/&lt;site&gt;/sourcedata/&lt;stream&gt;/&lt;instance&gt;.git<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span>/path/to/a/new/session_data/<span class="w"> </span>--item<span class="w"> </span>--dry-run
+</span></code></pre></div>
+<p>Remove <code>--dry-run</code> to index.</p>
+<h2 id="indexing-from-a-data-receiver">Indexing from a data receiver<a class="headerlink" href="#indexing-from-a-data-receiver" title="Permanent link">&para;</a></h2>
+<p>Indexing can be triggered by the receiver itself once a session is complete. With DCMTK's
+<code>storescp</code> as the DICOM receiver from the MRI console or relayed from a PACS:</p>
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>storescp<span class="w"> </span>--output-directory<span class="w"> </span>/data/incoming<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span>--sort-on-study-uid<span class="w"> </span>study<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span>--eostudy-timeout<span class="w"> </span><span class="m">60</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span>--exec-on-eostudy<span class="w"> </span><span class="s2">"faire index --item --clone /data/faire/&lt;instance&gt; \</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="s2">        https://dbp.fedr8.org/digital-brain-project/&lt;site&gt;/sourcedata/dicoms/&lt;instance&gt;.git #p"</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span>&lt;port&gt;
+</span></code></pre></div>
+<p><code>#p</code> is the folder of the study just received; <code>--eostudy-timeout</code> is how long without new
+images ends a study. The same pattern applies to other receivers (a sync of the task computer,
+the MEG acquisition machine) when they can run a command after a transfer.</p>
+<p>A docker image containing <code>faire</code> and <code>dcmtk</code>'s <code>storescp</code> is available at `docker://ghcr.io/neurofedr8/faire-bids:latest</p>
+<div class="admonition note">
+<p class="admonition-title">TODO</p>
+<p>Per-site receivers (DICOM node, MEG, eye tracker, task PC), their service units, the token
+they use and the handling/clean-up of <code>/data/incoming</code> once indexed.</p>
+</div>
 
 
 
@@ -975,12 +1232,12 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["tabs", "content.code.copy", "content.code.annotate"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["tabs", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="js/mathjax.js"></script>
+        <script src="../js/mathjax.js"></script>
       
         <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
       

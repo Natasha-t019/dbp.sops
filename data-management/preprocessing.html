@@ -12,28 +12,28 @@
         <meta name="author" content="The DBP team">
       
       
-        <link rel="canonical" href="https://www.nipreps.org/sops-cookiecutter/qa-qc.html">
+        <link rel="canonical" href="https://www.nipreps.org/sops-cookiecutter/data-management/preprocessing.html">
       
       
-        <link rel="prev" href="naming.html">
+        <link rel="prev" href="qa-qc.html">
       
       
-        <link rel="next" href="preprocessing.html">
+        <link rel="next" href="neuralreport.html">
       
       
         
       
       
-      <link rel="icon" href="assets/images/favicon.png">
+      <link rel="icon" href="../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Quality Assessment and Control - Digital Brain Project - (SOP) </title>
+        <title>Preprocessing - Digital Brain Project - (SOP) </title>
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
       
   
@@ -67,9 +67,9 @@
       
     
     
-      <link rel="stylesheet" href="stylesheets/extra.css">
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#qa-qc" class="md-skip">
+        <a href="#preprocessing" class="md-skip">
           Skip to content
         </a>
       
@@ -103,7 +103,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="Digital Brain Project - (SOP) " class="md-header__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
+    <a href="../index.html" title="Digital Brain Project - (SOP) " class="md-header__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -123,7 +123,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Quality Assessment and Control
+              Preprocessing
             
           </span>
         </div>
@@ -201,7 +201,7 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="Digital Brain Project - (SOP) " class="md-nav__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
+    <a href="../index.html" title="Digital Brain Project - (SOP) " class="md-nav__button md-logo" aria-label="Digital Brain Project - (SOP) " data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -219,7 +219,7 @@
   
   
     <li class="md-nav__item">
-      <a href="index.html" class="md-nav__link">
+      <a href="../index.html" class="md-nav__link">
         
   
   
@@ -246,7 +246,7 @@
   
   
     <li class="md-nav__item">
-      <a href="changes.html" class="md-nav__link">
+      <a href="../changes.html" class="md-nav__link">
         
   
   
@@ -273,7 +273,7 @@
   
   
     <li class="md-nav__item">
-      <a href="recruitment.html" class="md-nav__link">
+      <a href="../recruitment.html" class="md-nav__link">
         
   
   
@@ -347,7 +347,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-mri.html" class="md-nav__link">
+      <a href="../acquisition-mri.html" class="md-nav__link">
         
   
   
@@ -375,7 +375,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-meg.html" class="md-nav__link">
+      <a href="../acquisition-meg.html" class="md-nav__link">
         
   
   
@@ -403,7 +403,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-ieeg.html" class="md-nav__link">
+      <a href="../acquisition-ieeg.html" class="md-nav__link">
         
   
   
@@ -431,7 +431,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-eye.html" class="md-nav__link">
+      <a href="../acquisition-eye.html" class="md-nav__link">
         
   
   
@@ -459,7 +459,7 @@
   
   
     <li class="md-nav__item">
-      <a href="acquisition-other.html" class="md-nav__link">
+      <a href="../acquisition-other.html" class="md-nav__link">
         
   
   
@@ -541,7 +541,7 @@
   
   
     <li class="md-nav__item">
-      <a href="mtb-instructions.html" class="md-nav__link">
+      <a href="../mtb-instructions.html" class="md-nav__link">
         
   
   
@@ -569,7 +569,7 @@
   
   
     <li class="md-nav__item">
-      <a href="cognitive-tasks.html" class="md-nav__link">
+      <a href="../cognitive-tasks.html" class="md-nav__link">
         
   
   
@@ -597,7 +597,7 @@
   
   
     <li class="md-nav__item">
-      <a href="games.html" class="md-nav__link">
+      <a href="../games.html" class="md-nav__link">
         
   
   
@@ -625,7 +625,7 @@
   
   
     <li class="md-nav__item">
-      <a href="retinotopy.html" class="md-nav__link">
+      <a href="../retinotopy.html" class="md-nav__link">
         
   
   
@@ -660,7 +660,7 @@
   
   
     <li class="md-nav__item">
-      <a href="session-design.html" class="md-nav__link">
+      <a href="../session-design.html" class="md-nav__link">
         
   
   
@@ -736,6 +736,90 @@
   
   
     <li class="md-nav__item">
+      <a href="data-management-setup.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="data-indexing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data indexing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="data-curation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data curation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="naming.html" class="md-nav__link">
         
   
@@ -744,6 +828,34 @@
     
   
     Naming conventions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="qa-qc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quality Assessment and Control
   
 
     
@@ -773,14 +885,14 @@
         
       
       
-      <a href="qa-qc.html" class="md-nav__link md-nav__link--active">
-        
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
   
   
   <span class="md-ellipsis">
     
   
-    Quality Assessment and Control
+    Preprocessing
   
 
     
@@ -788,21 +900,10 @@
   
   
 
-      </a>
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="preprocessing.html" class="md-nav__link">
+      <a href="preprocessing.html" class="md-nav__link md-nav__link--active">
         
   
   
@@ -818,6 +919,70 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Principles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mri-pipelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MRI pipelines
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-modalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other modalities
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changing-a-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changing a pipeline
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -906,6 +1071,58 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Principles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mri-pipelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MRI pipelines
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-modalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other modalities
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changing-a-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changing a pipeline
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -921,7 +1138,111 @@
 
 
 
-<h1 id="qa-qc">Quality Assessment and Control<a class="headerlink" href="#qa-qc" title="Permanent link">&para;</a></h1>
+<h1 id="preprocessing">Preprocessing<a class="headerlink" href="#preprocessing" title="Permanent link">&para;</a></h1>
+<p>Preprocessing is run by faire in CI, on the site's <code>preproc-runner</code>, and nothing is run by hand.
+Each pipeline is a derivative dataset of the study, created from a
+<a href="https://neurofedr8.github.io/faire-bids/">faire-bids</a> template and recorded in the site's
+ma-DMP (see <a href="data-management-setup.html">Setup</a>). Tools run as pinned containers
+(<a href="https://github.com/ReproNim/containers">ReproNim containers</a>, release <code>1.20260903.0</code>), and every
+call is recorded in the git history with <code>datalad run</code>.</p>
+<h2 id="principles">Principles<a class="headerlink" href="#principles" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>One session at a time</strong>: a merge of a session into the raw BIDS <code>dev</code> branch opens a
+  <code>convert/&lt;sample&gt;</code> branch and draft merge request in each derivative; they merge without
+  touching each other's files. sMRIPrep and QSIPrep use a <em>session-wise</em> anatomical
+  reference; fMRIPrep uses the first session of the subject.</li>
+<li><strong>Defaced data only</strong>: derivatives read the raw BIDS dataset, where anatomical images were
+  defaced at conversion. Undefaced images stay in the sensitive store, out of reach of
+  <code>preproc-runner</code>.</li>
+<li><strong>Reviewed like raw data</strong>: each derivative session passes <code>bids-validator</code> and is approved by
+  a person before <code>faire merge</code> (see <a href="qa-qc.html">QA/QC</a>).</li>
+<li><strong>Layout</strong>: raw BIDS at <code>rawbids</code>, derivatives at <code>derivatives/&lt;name&gt;</code>, each with the
+  BIDS-Derivatives <code>SourceDatasets</code> pointing to its sources.</li>
+</ul>
+<h2 id="mri-pipelines">MRI pipelines<a class="headerlink" href="#mri-pipelines" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    raw[(rawbids)] --&gt; mriqc[MRIQC&lt;br/&gt;preview]
+    raw --&gt; smriprep[sMRIPrep&lt;br/&gt;anat]
+    raw --&gt; fmriprep[fMRIPrep&lt;br/&gt;func]
+    raw --&gt; qsiprep[QSIPrep&lt;br/&gt;dwi]
+    qsiprep --&gt; qsirecon[QSIRecon]
+    smriprep -. FreeSurfer .-&gt; qsirecon</code></pre>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Tool (version)</th>
+<th>Input</th>
+<th>Output</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mriqc</code></td>
+<td>MRIQC 24.0.2</td>
+<td>all NIfTI of the session</td>
+<td>image quality metrics and HTML report</td>
+<td>blocking validator; preview</td>
+</tr>
+<tr>
+<td><code>smriprep</code></td>
+<td>sMRIPrep, from fMRIPrep 25.2.5 <code>--anat-only</code></td>
+<td><code>anat</code> (T1w)</td>
+<td>brain extraction, tissue segmentation, spatial normalization, FreeSurfer surfaces, report</td>
+<td>blocking validator</td>
+</tr>
+<tr>
+<td><code>fmriprep</code></td>
+<td>fMRIPrep 25.2.5</td>
+<td><code>anat</code> and <code>func</code> (BOLD)</td>
+<td>preprocessed BOLD (motion, distortion, slice timing, resampling to template space), confounds, report</td>
+<td>blocking validator</td>
+</tr>
+<tr>
+<td><code>qsiprep</code></td>
+<td>QSIPrep 26.0.0</td>
+<td><code>dwi</code></td>
+<td>denoised, motion/distortion-corrected DWI at 2 mm isotropic (<code>output_resolution</code>), report</td>
+<td>blocking validator</td>
+</tr>
+<tr>
+<td><code>qsirecon</code></td>
+<td>QSIRecon 26.0.0</td>
+<td><code>qsiprep</code> + FreeSurfer of <code>smriprep</code></td>
+<td>tractography and microstructure (default spec <code>mrtrix_multishell_msmt_ACT-hsvs</code>)</td>
+<td>advisory validator</td>
+</tr>
+</tbody>
+</table>
+<p>Which derivatives a site runs depends on the MRI data in its plan (<code>anat</code>, <code>func</code>, <code>dwi</code>);
+bootstrap proposes them. Details specific to the DBP acquisitions (3T and 7T, multiband BOLD)
+are in <a href="../acquisition-mri.html">MRI sequence</a>.</p>
+<p>Notes on specific pipelines:</p>
+<ul>
+<li><strong>fMRIPrep</strong> runs with <code>--level resampling</code> and <code>--subject-anatomical-reference first-lex</code>:
+  the anatomical reference of a subject is its first session (lexicographic order), which the
+  other sessions share.</li>
+<li><strong>sMRIPrep</strong> is fMRIPrep's <code>--anat-only</code>, at the same version, so that fMRIPrep can reuse its
+  outputs. FreeSurfer outputs are kept in <code>sourcedata/freesurfer</code> of the dataset.</li>
+<li><strong>FreeSurfer license</strong>: the CI variable <code>FS_LICENSE</code> (type <em>File</em>) on the site group.</li>
+<li><strong>QSIRecon</strong> needs QSIPrep and sMRIPrep; its reconstruction spec is a template answer.</li>
+</ul>
+<h2 id="other-modalities">Other modalities<a class="headerlink" href="#other-modalities" title="Permanent link">&para;</a></h2>
+<p>MEG, EEG and iEEG are converted to BIDS with MNE-BIDS and checked as raw data; no derivative
+pipeline is set up for them yet. The ephys sessions' anatomical MRI (DICOM-only session) is
+processed by sMRIPrep, for source localization.</p>
+<div class="admonition note">
+<p class="admonition-title">TODO</p>
+<p>Preprocessing of MEG/EEG/iEEG, eye-tracking and physiological data; extra derivatives
+(e.g. MRS, retinotopy) and analysis-level outputs; DBP-wide choices for template spaces
+and output resolution.</p>
+</div>
+<h2 id="changing-a-pipeline">Changing a pipeline<a class="headerlink" href="#changing-a-pipeline" title="Permanent link">&para;</a></h2>
+<p>Tool versions and options are set per dataset in <code>.datalad/config</code> on its <code>base</code> branch; the
+<code>update</code> task carries them to the open sessions. Do not edit them per site: propose the change
+in the faire-bids templates, bump the version pinned in each site's <code>dmp.json</code>, and run
+<code>faire init</code> again.</p>
 
 
 
@@ -975,12 +1296,12 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["tabs", "content.code.copy", "content.code.annotate"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["tabs", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="js/mathjax.js"></script>
+        <script src="../js/mathjax.js"></script>
       
         <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
       
