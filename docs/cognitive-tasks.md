@@ -110,6 +110,8 @@ Click below for practice manual for each task: <br>
 
 ### WCST – Wisconsin Card Sorting Test { #wcst }
 
+**Description:** The participant sorts cards by matching each one to one of four reference cards. The sorting rule (color, shape or number of symbols) is never stated: the participant works it out from the correct or incorrect feedback, and the rule changes without warning. The task measures rule learning and cognitive flexibility.
+
 | Card Screen | Feedback(correct) | Feedback(incorrect) |
 |---|---|---|
 | <img src="assets/cogtask/images/wcst-card.png" width="350">  | <img src="assets/cogtask/images/feedback-correct.png" width="300">  | <img src="assets/cogtask/images/feedback-incorrect.png" width="300">  |
@@ -141,6 +143,8 @@ uv run run.py WCST --run 00 --subject sub-GT01 --session 01 \
 ```
 
 ### VCST – Verbal Card Sorting Test { #vcst }
+
+**Description:** A verbal version of the card sorting test: the cards show words, and the hidden sorting rule is word length, starting letter or semantic category (names, animals, food, nonwords). As in the WCST, the participant learns the rule from feedback, and the rule changes without warning.
 
 | Card Screen | Feedback(correct) | Feedback(incorrect) |
 |---|---|---|
@@ -175,6 +179,8 @@ uv run run.py WCST --run 00 --subject sub-GT01 --session 01 \
 
 ### ARC – Abstraction and Reasoning Corpus { #arc }
 
+**Description:** Abstract reasoning: the participant sees two examples of an input grid turned into an output grid, works out the pattern, and then accepts or rejects a test item that applies it. Items come from the ARC-AGI-1 set, in easy, medium and hard versions.
+
 | Example | Test Item |
 |---|---|
 | <img src="assets/cogtask/images/arc-example.png" width="350"> | <img src="assets/cogtask/images/arc-test.png" width="350">| 
@@ -206,6 +212,8 @@ uv run run.py ARC --run 00 --subject sub-GT01 --session 01 \
 ```
 
 ### Syllogisms – Syllogistic Reasoning { #syllogisms }
+
+**Description:** Logical reasoning: the participant reads the premises of an argument, then judges whether a conclusion follows logically from them. The arguments vary in whether they are valid, whether their content agrees with, violates or is neutral to real-world knowledge, or is nonsense, and how complex they are.
 
 | Arguments screen | Query screen |
 |---|---|

@@ -256,6 +256,8 @@ Instead of typing each command, start the practice runs from a menu: `python tut
 
 ### Reading
 
+**Description:** Language localizer: the participant reads sentences, or lists of made-up words (nonwords), shown one word at a time.
+
 | Sentences | Nonwords |
 |---|---|
 | <video controls preload="metadata" width="320" src="assets/mtb/videos/reading_sentences.mp4"></video> | <video controls preload="metadata" width="320" src="assets/mtb/videos/reading_nonwords.mp4"></video> |
@@ -271,6 +273,8 @@ as you see it.
 - **Practice run file:** run_01
 
 ### Grid
+
+**Description:** Spatial working memory: the participant remembers which boxes of a grid lit up, then picks the grid that matches.
 
 | Easy | Hard |
 |---|---|
@@ -288,6 +292,8 @@ RIGHT if it is the right one. You have 2 seconds to answer.
 
 ### Story
 
+**Description:** Theory of mind: the participant reads a short story, about what a person believes (false belief) or about a photo, map or sign (false photo), and judges whether a statement about it is true.
+
 | False belief | False photo |
 |---|---|
 | <video controls preload="metadata" width="320" src="assets/mtb/videos/story_false_belief.mp4"></video> | <video controls preload="metadata" width="320" src="assets/mtb/videos/story_false_photo.mp4"></video> |
@@ -304,6 +310,8 @@ what a person thinks, others about things like photos, maps or signs.
 
 ### Search
 
+**Description:** Visual search: the participant looks for an upright letter L among similar corner shapes.
+
 | Example: hard (8 shapes) |
 |---|
 | <video controls preload="metadata" width="320" src="assets/mtb/videos/search_hard.mp4"></video> |
@@ -318,6 +326,8 @@ display stays up for only 2 seconds, so answer quickly.
 - **Practice run file:** run_04
 
 ### Tower
+
+**Description:** Intuitive physics: the participant watches a tower of blocks and judges where it would fall (stability) or which color it has more of (color, the control condition).
 
 | Stability | Color |
 |---|---|
@@ -337,6 +347,8 @@ blue, RIGHT for yellow. After each answer you see a check if right, a cross if w
 
 ### Rotation
 
+**Description:** Mental rotation: the participant judges whether two 3D objects made of cubes are the same object rotated, or mirror images.
+
 | Example: hard |
 |---|
 | <video controls preload="metadata" width="320" src="assets/mtb/videos/rotation_hard.mp4"></video> |
@@ -352,6 +364,8 @@ is hard, so do not worry if you miss some.
 - **Practice run file:** run_06
 
 ### Numbers
+
+**Description:** Verbal working memory: the participant remembers a sequence of eight number words, then picks the matching sequence of digits.
 
 | Example: hard (8 numbers) |
 |---|
@@ -369,6 +383,8 @@ Press LEFT if the left one matches, RIGHT if the right one does. You have 3.5 se
 
 ### Motor: left and right index
 
+**Description:** Motor localizer: the participant presses with the left or the right index finger in time with a flashing circle.
+
 | Left index | Right index |
 |---|---|
 | <video controls preload="metadata" width="320" src="assets/mtb/videos/motor_left_index.mp4"></video> | <video controls preload="metadata" width="320" src="assets/mtb/videos/motor_right_index.mp4"></video> |
@@ -384,6 +400,8 @@ hands and your head still.
 - **Practice run file:** run_08
 
 ### Motor: feet and tongue
+
+**Description:** Motor localizer: the participant moves the toes of both feet, or the tongue, in time with a flashing circle.
 
 | Feet | Tongue |
 |---|---|
@@ -402,6 +420,8 @@ still.
 
 ### Movie
 
+**Description:** Naturalistic viewing: the participant watches a short movie clip without sound.
+
 | Example |
 |---|
 | <video controls preload="metadata" width="320" src="assets/mtb/videos/movie.mp4"></video> |
@@ -415,6 +435,8 @@ sound. There is nothing to press. Keep your head still and watch the screen.
 
 ### Knot
 
+**Description:** Action observation: the participant watches hands tie a knot with a rope and tries to remember it.
+
 | Example |
 |---|
 | <video controls preload="metadata" width="320" src="assets/mtb/videos/knot.mp4"></video> |
@@ -427,6 +449,8 @@ try to remember the knot. There is nothing to press. Keep your head still.
 - **Practice run file:** run_10 to run_12
 
 ### Rest
+
+**Description:** Baseline: the participant looks at a fixation cross and relaxes.
 
 | Instruction screen | What they see (30 s) |
 |---|---|

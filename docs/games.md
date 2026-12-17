@@ -76,25 +76,32 @@ None of the selected games require translation.
 
 ### Baba Is Auto { #baba-is-auto }
 
-- **Summary:** *TBD*
+- **Summary:** A puzzle game based on *Baba Is You*, in which the rules of each level
+  (for example "BABA IS YOU", "WALL IS STOP", "FLAG IS WIN") are word blocks on the board.
+  The participant pushes the blocks to break or make rules, which changes what they control,
+  what blocks them and how the level is won. *(From the public baba-is-auto project; to be
+  confirmed for the DBP version.)*
 - **Target duration:** 30 min (note: ideally 1h30; could be longer if needed)
 - **Participant instructions:** *TBD*
 - **Controls / response buttons:** *TBD*
 - **Practice:** *TBD*
 - **Translation / site notes:** No translation needed
 - **Code & setup:** *TBD*
-- **References:** *TBD*
+- **References:** [baba-is-auto](https://github.com/utilForever/baba-is-auto) (Baba Is You simulator)
 
 ### VizDoom { #vizdoom }
 
-- **Summary:** *TBD*
+- **Summary:** A first-person 3D game based on the classic shooter *Doom*, run through the
+  ViZDoom research platform. The participant moves through the environment and acts on what
+  they see on screen. *(From the public ViZDoom platform; the scenarios used in DBP are to be
+  confirmed.)*
 - **Target duration:** 60 min
 - **Participant instructions:** *TBD*
 - **Controls / response buttons:** *TBD*
 - **Practice:** *TBD*
 - **Translation / site notes:** No translation needed
 - **Code & setup:** *TBD*
-- **References:** *TBD*
+- **References:** Kempka et al. (2016), [ViZDoom: A Doom-based AI Research Platform for Visual Reinforcement Learning](https://arxiv.org/abs/1605.02097)
 
 ### LiquidSort (game1) { #liquidsort }
 
